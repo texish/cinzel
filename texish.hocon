@@ -1,5 +1,6 @@
-package { name = "cinzel", version = "1.0.0", license = "OFL-1.1", texish = "0.0.4" }
+package { name = "cinzel", version = "1.1.0", license = "OFL-1.1", texish = "0.0.5" }
 typeface {
+  title = "Cinzel"
   license = "fonts/Cinzel/OFL.txt"
   script = "Latn"
   ligatures = "marks"
